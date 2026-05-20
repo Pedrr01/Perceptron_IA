@@ -1,0 +1,148 @@
+Dados utilizados
+
+| Aluno      | Estudou  | Fez o trabalho | Passou  |
+|------------|----------|----------------|---------|
+| Joãozinho  | 0        | 0              | 0       |
+| Huguinho   | 0        | 1              | 0       |
+| Zezinho    | 1        | 0              | 1       |
+| Luizinho   | 1        | 1              | 1       |
+
+--------------------------------------------------
+
+Pesos iniciais:
+w1 = 0
+w2 = 0
+
+Taxa de aprendizagem:
+α = 0,1
+
+Número de ciclos:
+2
+
+--------------------------------------------------
+
+CICLO 1
+
+Exemplo 1 — Joãozinho
+
+Entrada:
+x = [0,0]
+
+Saída desejada:
+d = 0
+
+u = 0
+
+Saída obtida:
+y = 1
+
+Erro:
+erro = -1
+
+Novos pesos:
+w1 = 0
+w2 = 0
+
+--------------------------------------------------
+
+Exemplo 2 — Huguinho
+
+Entrada:
+x = [0,1]
+
+Saída desejada:
+d = 0
+
+Saída obtida:
+y = 1
+
+Erro:
+erro = -1
+
+Novos pesos:
+w1 = 0
+w2 = -0,1
+
+--------------------------------------------------
+
+Exemplo 3 — Zezinho
+
+Entrada:
+x = [1,0]
+
+Saída desejada:
+d = 1
+
+Saída obtida:
+y = 1
+
+Erro:
+erro = 0
+
+Pesos permanecem:
+w1 = 0
+w2 = -0,1
+
+--------------------------------------------------
+
+Exemplo 4 — Luizinho
+
+Entrada:
+x = [1,1]
+
+Saída desejada:
+d = 1
+
+Saída obtida:
+y = 0
+
+Erro:
+erro = 1
+
+Novos pesos:
+w1 = 0,1
+w2 = 0
+
+--------------------------------------------------
+
+CICLO 2
+
+Exemplo 1 — Joãozinho
+
+Pesos:
+w1 = 0,1
+w2 = 0
+
+--------------------------------------------------
+
+Exemplo 2 — Huguinho
+
+Novos pesos:
+w1 = 0,1
+w2 = -0,1
+
+--------------------------------------------------
+
+Exemplo 3 — Zezinho
+
+Pesos mantidos:
+w1 = 0,1
+w2 = -0,1
+
+--------------------------------------------------
+
+Exemplo 4 — Luizinho
+
+Pesos finais:
+w1 = 0,1
+w2 = -0,1
+
+--------------------------------------------------
+
+RESULTADO
+
+Após duas iterações, os pesos finais encontrados pelo perceptron foram:
+
+w1 = 0,1
+w2 = -0,1
+
